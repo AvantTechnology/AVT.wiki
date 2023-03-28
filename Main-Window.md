@@ -12,7 +12,7 @@
 
 ## `F:` Open Session Comments
 
-## `G:` Open Flow Designer
+## `G:` Open Flow Designer Window
 
 ## `H:` Open Add Clients Window
 
