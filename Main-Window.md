@@ -8,24 +8,24 @@
 
 ## `D:` Dead Mans Switch Status
 
-## `E:` Open Server Configuration Window
+## `E:` Open [[Server Configuration Window]]
 
-## `F:` Open Session Comments
+## `F:` Open [[Session Comments]]
 
-## `G:` Open Flow Designer Window
+## `G:` Open [[Flow Designer Window]]
 
-## `H:` Open Add Clients Window
+## `H:` Open [[Add Clients Window]]
 
-## `I:` Open Client File Operations Window
+## `I:` Open [[Client File Operations Window]]
 
-## `J:` Open Client Tools Window
+## `J:` Open [[Client Tools Window]]
 
-## `K:` Open Thermal Chamber Configuration Window
+## `K:` Open [[Thermal Chamber Configuration Window]]
 
-## `L:` Open MCU Configuration Window
+## `L:` Open [[MCU Configuration Window]]
 
-## `M:` Open MQTT Configuration Window
+## `M:` Open [[MQTT Configuration Window]]
 
-## `N:` Open Log Viewer
+## `N:` Open [[Log Viewer]]
 
 ## `O:` Session Clients
