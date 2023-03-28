@@ -18,12 +18,15 @@ Client Display
 
 ## Guides
 Installing The Client & Prerequisites
+
 Installing The Server & Prerequisites
+
 Creating a Flow Basics
  - Client Flow Properties / Property References
  - Flow Best Practices
  - Using Cycles & Steps
  - Creating Synchronized Flows
+
 Flow Examples
  - Simple Cold Boot
  - Simple Cold Warm Boot (With Steps)
