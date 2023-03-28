@@ -1,7 +1,7 @@
 Welcome to the AVTServer wiki!
 
 ## Specific Docs:
-[Main Window](docs/MainWindow)
+[[Main Window]]
  - Server Config Window
  - Comments Window
  - Flow Designer Window
