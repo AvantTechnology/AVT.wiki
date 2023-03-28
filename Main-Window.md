@@ -13,15 +13,23 @@ Current flow file path as set by the [[Flow Designer Window]].
 
 The flow will be continuously validated as the clients and their configurations change. 
 
-Green text indicates that validation has passed and the flow can be run.
+|Text Color|Description|
+|-|-|
+|![image](https://user-images.githubusercontent.com/43618984/228355669-8741a135-e2fb-4077-9108-651e4301a0b3.png)|Green text indicates that validation has passed and the flow can be run.|
+|![image](https://user-images.githubusercontent.com/43618984/228355778-d0bea401-0ca9-4b29-b8de-7c20a1eb03b6.png)|Red text indicates a validation failure. Hovering the mouse over the red text will reveal more information about which clients have failed validation.|
 
-![image](https://user-images.githubusercontent.com/43618984/228355669-8741a135-e2fb-4077-9108-651e4301a0b3.png)
-
-Red text indicates a validation failure. Hovering the mouse over the red text will reveal more information about which clients have failed validation.
-
-![image](https://user-images.githubusercontent.com/43618984/228355778-d0bea401-0ca9-4b29-b8de-7c20a1eb03b6.png)
 
 ## `D:` Dead Mans Switch Status
+Shows the status of the "Dead Mans Switch" if configured in [[Server Configuration Window]] for power outage detection.
+|Icon|Description|
+|-|-|
+|![image](https://user-images.githubusercontent.com/43618984/228357189-70ddbe60-71d0-442d-b8d7-f6b20273c065.png)|Dead Mans Switch is disabled.|
+|![image](https://user-images.githubusercontent.com/43618984/228358629-743701a0-a312-485f-bbbf-837e2ddcf0d2.png)|Pinging the Dead Mans Switch has recently been successful.| 
+|![image](https://user-images.githubusercontent.com/43618984/228359100-98f3009d-37f1-44af-9588-88ebb3caad8f.png)|Pinging the Dead Mans Switch has recently been unsuccessful.|
+|![image](https://user-images.githubusercontent.com/43618984/228359306-71ee247b-ae53-4abd-8f7b-f7a3e38cda56.png)|Pinging the Dead Mans Switch has been unsuccessful for the amount of time configured in the [[Server Configuration Window]] and the Dead Mans Switch Flow has been run.
+
+
+
 
 ## `E:` Open [[Server Configuration Window]]
 
@@ -42,5 +50,8 @@ Red text indicates a validation failure. Hovering the mouse over the red text wi
 ## `M:` Open [[MQTT Configuration Window]]
 
 ## `N:` Open [[Log Viewer]]
+
+![image](https://user-images.githubusercontent.com/43618984/228358954-40096870-f353-4fe3-952e-873d378a9c41.png)
+
 
 ## `O:` Session Clients
