@@ -31,3 +31,5 @@ Flow Examples
  - Simple Cold Boot
  - Simple Cold Warm Boot (With Steps)
  - Synchronized Cold Warm Boot
+
+[Setting Up Tasmota Plugs](https://github.com/AvantTechnology/AVTSuiteCore/wiki/Setting-Up-Tasmota-Plugs)
