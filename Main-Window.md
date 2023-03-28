@@ -21,15 +21,15 @@ The flow will be continuously validated as the clients and their configurations 
 
 ## `D:` Dead Mans Switch Status
 Shows the status of the "Dead Mans Switch" if configured in [[Server Configuration Window]] for power outage detection.
+
+Hovering the mouse over the icon will reveal more information about the status.
+
 |Icon|Description|
 |-|-|
 |![image](https://user-images.githubusercontent.com/43618984/228357189-70ddbe60-71d0-442d-b8d7-f6b20273c065.png)|Dead Mans Switch is disabled.|
 |![image](https://user-images.githubusercontent.com/43618984/228358629-743701a0-a312-485f-bbbf-837e2ddcf0d2.png)|Pinging the Dead Mans Switch has recently been successful.| 
 |![image](https://user-images.githubusercontent.com/43618984/228359100-98f3009d-37f1-44af-9588-88ebb3caad8f.png)|Pinging the Dead Mans Switch has recently been unsuccessful.|
-|![image](https://user-images.githubusercontent.com/43618984/228359306-71ee247b-ae53-4abd-8f7b-f7a3e38cda56.png)|Pinging the Dead Mans Switch has been unsuccessful for the amount of time configured in the [[Server Configuration Window]] and the Dead Mans Switch Flow has been run.
-
-
-
+|![image](https://user-images.githubusercontent.com/43618984/228359306-71ee247b-ae53-4abd-8f7b-f7a3e38cda56.png)|Pinging the Dead Mans Switch has been unsuccessful for the amount of time configured in the [[Server Configuration Window]] and the Dead Mans Switch Flow has been run. **OR** The Dead Mans Switch Flow has failed validation.
 
 ## `E:` Open [[Server Configuration Window]]
 
