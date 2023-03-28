@@ -45,10 +45,31 @@ Hovering the mouse over the icon will reveal more information about the status.
 ## `J:` Open [[Client Tools Window]]
 
 ## `K:` Open [[Thermal Chamber Configuration Window]]
+Opens the [[Thermal Chamber Configuration Window]] and will show the connection status of the thermal chamber if enabled.
+
+|Icon |Description|
+|--|--|
+|![image](https://user-images.githubusercontent.com/43618984/228375308-95b3449d-ad89-4fbb-91f2-2d97dce0aa64.png)|Thermal chamber disabled or disconnected.|
+|![image](https://user-images.githubusercontent.com/43618984/228375740-60c813b1-cf1a-465c-a806-95e0bf563ac4.png)|Thermal chamber connected.|
+
 
 ## `L:` Open [[MCU Configuration Window]]
+Opens the [[MCU Configuration Window]] and will show the connection status of the MCU if enabled.
+
+|Icon |Description|
+|--|--|
+|![image](https://user-images.githubusercontent.com/43618984/228375375-e0aeedf5-d4cf-4c30-8345-244f010c1af7.png)|MCU disabled or disconnected.|
+|![image](https://user-images.githubusercontent.com/43618984/228375767-c6a4b762-7544-4c07-a9bc-e90e1142f09e.png)|MCU connected.|
+
 
 ## `M:` Open [[MQTT Configuration Window]]
+Opens the [[MQTT Configuration Window]] and will show the connection status of the MQTT broker if enabled.
+
+|Icon |Description|
+|--|--|
+|![image](https://user-images.githubusercontent.com/43618984/228375413-b686183e-b381-4c6c-bb05-a337ab8d6652.png)|MQTT disabled or MQTT broker disconnected.|
+|![image](https://user-images.githubusercontent.com/43618984/228375827-cac89c74-e912-46d1-85dd-3fcaa531ef68.png)|MQTT broker connected.|
+
 
 ## `N:` Open [[Log Viewer Window]]
 Opens the [[Log Viewer Window]] and will show the status of the worst error in the log.
