@@ -2,7 +2,7 @@ Welcome to the AVTServer wiki!
 
 ## Specific Docs:
 [[Main Window]]
- - [[Server Config Window]]
+ - [[Server Configuration Window]]
  - Comments Window
  - Flow Designer Window
  - Add Clients Window
