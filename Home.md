@@ -23,6 +23,8 @@ Welcome to the AVTServer wiki!
 
 [Setting Up Tasmota Plugs](https://github.com/AvantTechnology/AVTSuiteCore/wiki/Setting-Up-Tasmota-Plugs)
 
+[[Compiling Session Data]]
+
 [[Creating a Flow Basics]]
  - [[Client Flow Properties / Property References]]
  - [[Flow Best Practices]]
