@@ -5,7 +5,7 @@ This window can be used to add timestamped comments for extra context when revie
 
 Comments can be submitted by pressing the **Add Comment** button or by pressing `Enter` on the keyboard.
 
-Additionally, pressing the `Esc` key will close the dialog. This so for convenience in situations where a trackpad is the only available pointing device.
+Additionally, pressing the `Esc` key will close the dialog. This for convenience in situations where a trackpad is the only available pointing device.
 
 The comments file is stored a path resembling:
 
