@@ -7,6 +7,7 @@ Comments can be submitted by pressing the **Add Comment** button or by pressing 
 
 Additionally, pressing the `Esc` key will close the dialog. This for convenience in situations where a trackpad is the only available pointing device.
 
+### Comments File
 The comments file is stored a path resembling:
 
 `[Session Logs Folder]\[Session Name]\Comments.csv`
