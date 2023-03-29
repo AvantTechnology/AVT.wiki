@@ -7,8 +7,22 @@ By default, clients that are currently in the session will default to checked an
 
 When the window opens it will send a broadcast message and all reachable clients on the same network. Every reachable client will appear in this window, including those currently connected to other servers. Clients connected to other servers will have status of `Paired to [Server IP]`.
 
+Each section can be collapsed by clicking the it's dark grey header.
+
 ### Client System
 Can send basic Wake On Lan, shutdown, and reboot commands to selected clients.
 
 ### SNMP
 Can set the outlet status of a specific SNMP outlet IP or an IP defined by each selected client's Flow Property Variables. See [[Client Flow Properties / Property References]].
+
+Link a property reference by clicking the link icon: 
+
+![image](https://user-images.githubusercontent.com/43618984/228633264-12936157-3fbd-442a-a3d1-821bd401f007.png)
+
+
+### RACADM
+Can send RACADM power up, shutdown, and force shutdown commands to a specific IDRAC IP or an IP defined by each selected client's Flow Property Variables. See [[Client Flow Properties / Property References]].
+
+Link a property reference by clicking the link icon: 
+
+![image](https://user-images.githubusercontent.com/43618984/228633264-12936157-3fbd-442a-a3d1-821bd401f007.png)
