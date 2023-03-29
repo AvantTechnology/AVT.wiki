@@ -5,7 +5,7 @@ This window is used to remove and add clients to the session by checking/uncheck
 
 By default, clients that are currently in the session will default to checked and will have a status of `Paired to this server`.
 
-When the window opens it will send a broadcast message and all reachable clients on the same network. Every reachable client will appear in this window, including those currently connected to other servers. Clients connected to other servers will have status of `Paired to [Server IP]`.
+When the window opens it will send a broadcast message and all reachable clients on the same network. Every reachable client will appear in this window, including those connected to other servers. Clients connected to other servers will have status of `Paired to [Server IP]`.
 
 Any client can be "stolen" from another server. It is best to do this when you are sure the client is not currently running on the other server.
 
