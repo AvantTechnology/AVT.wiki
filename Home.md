@@ -3,33 +3,33 @@ Welcome to the AVTServer wiki!
 ## Specific Docs:
 [[Main Window]]
  - [[Server Configuration Window]]
- - Comments Window
- - Flow Designer Window
- - Add Clients Window
- - Client File Operations Window
- - Client Tools Window
- - Thermal Chamber Configuration window
- - MCU Configuration Window
- - MQTT Configuration Window
- - Log Viewer Window
+ - [[Comments Window]]
+ - [[Flow Designer Window]]
+ - [[Add Clients Window]]
+ - [[Client File Operations Window]]
+ - [[Client Tools Window]]
+ - [[Thermal Chamber Configuration window]]
+ - [[MCU Configuration Window]]
+ - [[MQTT Configuration Window]]
+ - [[Log Viewer Window]]
 
-Client Display
- - Client Configuration Window
+[[Client Display]]
+ - [[Client Configuration Window]]
 
 ## Guides
-Installing The Client & Prerequisites
+[[Installing The Client & Prerequisites]]
 
-Installing The Server & Prerequisites
-
-Creating a Flow Basics
- - Client Flow Properties / Property References
- - Flow Best Practices
- - Using Cycles & Steps
- - Creating Synchronized Flows
-
-Flow Examples
- - Simple Cold Boot
- - Simple Cold Warm Boot (With Steps)
- - Synchronized Cold Warm Boot
+[[Installing The Server & Prerequisites]]
 
 [Setting Up Tasmota Plugs](https://github.com/AvantTechnology/AVTSuiteCore/wiki/Setting-Up-Tasmota-Plugs)
+
+[[Creating a Flow Basics]]
+ - [[Client Flow Properties / Property References]]
+ - [[Flow Best Practices]]
+ - [[Using Cycles & Steps]]
+ - [[Creating Synchronized Flows]]
+
+## Flow Examples
+ - [[Simple Cold Boot]]
+ - [[Simple Cold Warm Boot (With Steps)]]
+ - [[Synchronized Cold Warm Boot]]
