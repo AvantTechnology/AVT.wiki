@@ -8,7 +8,7 @@ Welcome to the AVTServer wiki!
  - [[Add Clients Window]]
  - [[Client File Operations Window]]
  - [[Client Tools Window]]
- - [[Thermal Chamber Configuration window]]
+ - [[Thermal Chamber Configuration Window]]
  - [[MCU Configuration Window]]
  - [[MQTT Configuration Window]]
  - [[Log Viewer Window]]
