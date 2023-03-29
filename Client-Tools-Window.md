@@ -7,7 +7,7 @@ By default, clients that are currently in the session will default to checked an
 
 When the window opens it will send a broadcast message and all reachable clients on the same network. Every reachable client will appear in this window, including those currently connected to other servers. Clients connected to other servers will have status of `Paired to [Server IP]`.
 
-Each section can be collapsed by clicking the it's dark grey header.
+Each section can be collapsed by clicking the its dark grey header.
 
 ### Client System
 Can send basic Wake On Lan, shutdown, and reboot commands to selected clients.
