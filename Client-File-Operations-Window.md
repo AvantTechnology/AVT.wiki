@@ -7,6 +7,8 @@ This window can be used to transfer, copy, move, and delete files and directorie
 This mode can transfer a file from the server system to the client systems with a size limit of 50MB.
 
 ### Update Client
+![image](https://user-images.githubusercontent.com/43618984/228613310-62625b56-17bf-499c-8983-3d295b5a98ca.png)
+
 This mode will update the client software and optionally restart the client.
 
 The update is complete when the client is restarted. However if you want to update many clients without interrupting running sessions you can disable restarting of the client. This means that the next time the client restarts as a component of its flow, it will be the running the updated version.
