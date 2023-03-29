@@ -12,7 +12,7 @@ Name for the session and will also be the folder name in the [Session Logs Folde
 ## Dead Man's Switch
 This optional feature can be used to detect power outages and run a specific flow in an outage event in order to preserve test hardware. 
 
-This feature works by intermittently sending a network ping to a device not connected to a battery backup. In the event of a power outage, the ping will fail and after a set timeout, a Dead Man's Switch flow can be run to perform safe shutdown and recovery actions before battery backups deplete. 
+This feature works by intermittently sending a network ping to a device not connected to a battery backup. In the event of a power outage, the ping will fail, and after a set timeout a Dead Man's Switch flow will be run to perform safe shutdown or other recovery actions before battery backups deplete. 
 
 A cheap router makes a great Dead Man's Switch ping device.
 
