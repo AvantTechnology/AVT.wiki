@@ -9,3 +9,7 @@ When the window opens it will send a broadcast message and all reachable clients
 
 Any client can be "stolen" from another server. It is best to do this when you are sure the client is not currently running on the other server.
 
+### Rescanning For Clients
+![image](https://user-images.githubusercontent.com/43618984/228603074-99aa3bc2-6121-41ed-a5a1-7985836c4fdf.png)
+
+Pressing the button in the top right of the window will send out another broadcast and add any newly reachable clients to the list.
