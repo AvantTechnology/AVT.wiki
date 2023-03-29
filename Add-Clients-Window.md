@@ -7,7 +7,7 @@ By default, clients that are currently in the session will default to checked an
 
 When the window opens it will send a broadcast message and all reachable clients on the same network. Every reachable client will appear in this window, including those connected to other servers. Clients connected to other servers will have status of `Paired to [Server IP]`.
 
-Any client can be "stolen" from another server. It is best to do this when you are sure the client is not currently running on the other server.
+Any client can be "stolen" from another server. It is best to do this when you are sure the client is not running on the other server.
 
 ### Rescanning For Clients
 ![image](https://user-images.githubusercontent.com/43618984/228603074-99aa3bc2-6121-41ed-a5a1-7985836c4fdf.png)
