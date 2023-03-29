@@ -34,7 +34,7 @@ Hovering the mouse over the icon will reveal more information about the status.
 
 ## `E:` Open [[Server Configuration Window]]
 
-## `F:` Open [[Session Comments]]
+## `F:` Open [[Comments Window]]
 
 ## `G:` Open [[Flow Designer Window]]
 
