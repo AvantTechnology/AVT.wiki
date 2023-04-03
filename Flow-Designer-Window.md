@@ -3,12 +3,22 @@
 ## Flow Designer Window
 
 ### `A:` Open Flow
+Opens a flow JSON file and also selects it as the flow for the session.
 
 ### `B:` Save Flow
+Saves the current flow if there is a flow file currently open. 
+
+If there is no flow file currently open the user will be prompted to pick a location and name for the flow file, similar to a "Save As".
+
+The saved flow file will bet set as the flow for the session.
 
 ### `C:` Save Flow As
+Prompts the user to pick a location and name for the flow file.
+
+The saved flow file will bet set as the flow for the session.
 
 ### `D:` New Flow
+Clears the flow canvas and closes any open flow file.
 
 ### `E:` Auto Arrange Nodes
 
