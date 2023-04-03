@@ -24,9 +24,12 @@ The saved flow file will bet set as the flow for the session.
 Clears the flow canvas and closes any open flow file.
 
 ### `E:` Auto Arrange Nodes
+Attempts to auto-arrange nodes so that nodes do not overlap but are tightly packed. 
 
+**NOTE:** This feature is experimental and may not always improve the layout of the flow.
 
 ### `F:` Center View
+Will scale and center the flow so that all nodes are in view.
 
 ### `G:` Validate Flow
 
