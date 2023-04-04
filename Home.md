@@ -21,7 +21,7 @@ Welcome to the AVTServer wiki!
 
 [[Installing The Server & Prerequisites]]
 
-[[Programming & Using The MCU]]
+[[Setting Up The MCU]]
 
 [Setting Up Tasmota Plugs](https://github.com/AvantTechnology/AVTSuiteCore/wiki/Setting-Up-Tasmota-Plugs)
 
