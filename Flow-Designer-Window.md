@@ -3,7 +3,9 @@
 # Flow Designer Window
 This window allows a user to load, save, and design a test flow for the session. 
 
-Each flow needs to have an entry node which can be set by clicking the flag icon on the node. The entry node is where every flow begins and generally where the flow loops if designed in such a way. See [Creating a Flow Basics](https://github.com/AvantTechnology/AVTServer/wiki/Creating-a-Flow-Basics) for more information. 
+Each flow needs to have an entry node which can be set by clicking the flag icon on the node. The entry node is where every flow begins and generally where the flow loops if designed in such a way. 
+
+**See [[Creating a Flow Basics]] for more information.**
 
 ## `A:` Open Flow
 Opens a flow JSON file and also selects it as the flow for the session.
@@ -45,11 +47,41 @@ Underlined messages can be clicked and will focus the view on the referenced nod
 Clicking the "Clear" button will clear and hide the messages section.
 
 ## `H:` Help
+Opens a help text dialog.
+
+![image](https://user-images.githubusercontent.com/43618984/230115533-9ab388af-8efc-482d-979d-b7ddd74654dc.png)
+
 
 ## `I:` Search Node
+Opens a search dialog where the user can search for all or part of a node's key.
+
+![image](https://user-images.githubusercontent.com/43618984/230116304-5c6f17a4-e0d9-46c4-8d05-b9ffc5b0e03d.png)
 
 ## `J:` Current Flow Path
+Displays the path of the currently open flow file. 
+
+This file will also be selected as the flow for the session when the flow designer is closed.
+
 
 ## `K:` Node Toolbox
+This section lists all nodes grouped by category.
+
+Clicking a category title will collapse the group and hide all nodes inside.
+
+Clicking a node will add it to the flow canvas at the top left.
 
 ## `L:` Flow Canvas
+This is where nodes can be configured, arranged, and connected.
+
+Left clicking and dragging on a node will mode it.
+
+Left clicking and dragging on the canvas will move the view. 
+
+Scrolling with the scroll wheel or clicking the zoom control buttons in the top right, will zoom in and out of the flow.
+
+Double clicking a node's port will begin creating a connection which can be completed by clicking another node. 
+
+Right clicking while creating a connection will cancel the connection.
+
+
+### For more detailed information about nodes and creating flows, see [[Creating a Flow Basics]].
