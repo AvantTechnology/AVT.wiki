@@ -27,3 +27,5 @@ The flow file to run in the event of a power outage. This flow can be created li
 
 ## Email Recipients
 The selected CSV file will be used to replace the `[DEFAULT_RECIPIENTS]` wildcard when used with email nodes.
+
+In order for emails to work correctly, the server's IP needs to be whitelisted. See [[Installing The Server & Prerequisites]].
