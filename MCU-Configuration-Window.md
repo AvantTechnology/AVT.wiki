@@ -3,3 +3,4 @@
 ## MCU Configuration Window
 This window is used to configure and test an attached microcontroller running the [AVT2 code](https://github.com/AvantTechnology/AVTSuiteCore/tree/main/Arduino/avt2).
 
+### See [[Setting Up The MCU]] for more information on connecting a microcontroller.
