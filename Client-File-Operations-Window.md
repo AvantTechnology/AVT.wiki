@@ -3,6 +3,9 @@
 ## Client File Operations Window
 This window can be used to transfer, copy, move, and delete files and directories on clients. Additionally it is used to update the client software.
 
+Each client is represented by a [[Client Display]] object.
+
+
 ### File Transfer
 This mode can transfer a file from the server system to the client systems with a size limit of 50MB.
 
