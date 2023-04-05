@@ -63,6 +63,8 @@ This section contains general user interactable buttons or toggles depending on 
 ## `I:` Test Drives
 This section lists the client's test drives and can be collapsed or expanded by clicking on the anywhere on the dark grey section of the client display.
 
+The client's test drives can be configured in the [[Client Configuration Window]].
+
 Each drive will display its physical disk number, model name, serial number, and temperature/status.
 
 A drive will appear red if it has unsuppressed errors.
