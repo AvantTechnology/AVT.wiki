@@ -45,8 +45,31 @@ This section displays the current cycle and step information for the client's fl
 
 In order for this to be accurate, the flow must actually use the built-in cycle and step counters. See [[Using Cycles & Steps]].
 
+## `G:` Client Version
+This section reflects the client's application and core versions. 
+
+This is normally hidden for clients when displayed in the main window.
+
+## `H:` Client Interaction Section
+This section contains general user interactable buttons or toggles depending on the context.
+
+|Icon |Description |
+|--|--|
+|![image](https://user-images.githubusercontent.com/43618984/230141978-9c0475f2-888e-45cd-b1ec-8a21c2403695.png)|This toggle allows the client to be selected from a list of other clients. A blue checkmark indicates that the client is selected.|
+|![image](https://user-images.githubusercontent.com/43618984/230143189-9f57bd87-6c41-4b9e-bf4d-f8ff4cee6a65.png)|This button opens the [[Client Configuration Window]].|
+|![image](https://user-images.githubusercontent.com/43618984/230143718-b42e691e-71ac-4cde-8a2b-abd63a6e3b16.png)|This button will start or stop the flow for the client.|
 
 
+## `I:` Test Drives
+This section lists the client's test drives and can be collapsed or expanded by clicking on the anywhere on the dark grey section of the client display.
+
+Each drive will display its physical disk number, model name, serial number, and temperature/status.
+
+A drive will appear red if it has unsuppressed errors.
+
+![image](https://user-images.githubusercontent.com/43618984/230145968-04e29e03-6456-4161-b3d7-3e046d9f393f.png)
+
+Double clicking a drive will open its [[Drive Detail Window]] which will show detailed SMART and error information for the drive.
 
 
 
