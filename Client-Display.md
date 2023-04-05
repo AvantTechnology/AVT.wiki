@@ -18,7 +18,25 @@ If the icon is solid grey, then the server has not received a heartbeat from the
 |![image](https://user-images.githubusercontent.com/43618984/230134347-e40869a5-3238-4b20-9f32-197a021919e7.png)| Any shade of lime means that the server has received a heartbeat from the client within the last 5 seconds, but the client is using an incorrectly configured IP (Loopback or APIPA IP). This will usually resolve itself after a short while.|
 |![image](https://user-images.githubusercontent.com/43618984/230135506-9a4957ff-d373-4bc8-91bb-2fc170a4242f.png)| A solid grey heart icon means that the server has not received a heartbeat for at least 5 seconds.|
 
+## `B:` Client Name
+Displays the system name of the client.
 
+## `C:` Client Status
+This is where general status messages appear for the client.
+
+When running a flow, the title of the currently running nodes will appear here.
+
+## `D:` Drives Temperature Range
+This section shows the minimum and maximum temperatures of all the client's test drives. 
+
+## `E:` Drives Total Warnings
+This section shows the total and unsuppressed error counts for all the client's test drives.
+
+Clicking this section will suppress errors.
+
+If there are unsuppressed errors, the total warnings section will appear red and show the unsuppressed error count in parenthesis.
+
+![image](https://user-images.githubusercontent.com/43618984/230137991-4411cde1-2ddf-4e31-9339-d90a41af2623.png)
 
 
 
