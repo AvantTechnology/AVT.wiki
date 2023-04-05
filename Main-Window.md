@@ -87,3 +87,5 @@ Opening the log viewer will clear the warning icon status.
 This area shows the clients currently associated with the session.
 
 To add or remove clients, use the [[Add Clients Window]].
+
+Each client is represented by a [[Client Display]] object. 
