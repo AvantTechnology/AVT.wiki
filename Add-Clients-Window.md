@@ -3,6 +3,8 @@
 ## Add Clients Window
 This window is used to remove and add clients to the session by checking/unchecking the checkbox on the right side of each client.
 
+Each client is represented by a [[Client Display]] object.
+
 By default, clients that are currently in the session will default to checked and will have a status of `Paired to this server`.
 
 When the window opens it will send a broadcast message and all reachable clients on the same network. Every reachable client will appear in this window, including those connected to other servers. Clients connected to other servers will have status of `Paired to [Server IP]`.
