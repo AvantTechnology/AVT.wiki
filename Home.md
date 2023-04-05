@@ -15,6 +15,7 @@ Welcome to the AVTServer wiki!
 
 [[Client Display]]
  - [[Client Configuration Window]]
+ - [[Drive Detail Window]]
 
 ## Guides
 [[Installing The Client & Prerequisites]]
