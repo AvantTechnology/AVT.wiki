@@ -3,6 +3,8 @@
 ## Client Tools Window
 This window is for convivence and can perform several basic actions on the selected client systems.
 
+Each client is represented by a [[Client Display]] object.
+
 By default, clients that are currently in the session will default to checked and will have a status of `Paired to this server`.
 
 When the window opens it will send a broadcast message and all reachable clients on the same network. Every reachable client will appear in this window, including those currently connected to other servers. Clients connected to other servers will have status of `Paired to [Server IP]`.
