@@ -25,6 +25,8 @@ How long the the Dead Man's Switch device needs to be un-pingable before a power
 ### Timeout Flow
 The flow file to run in the event of a power outage. This flow can be created like any other flow in the [[Flow Designer Window]].
 
+It is recommended that this flow be very concise and not contain any loops. See [[Flow Best Practices]] for general guidelines on creating Dead Man's Switch flows. 
+
 ## Email Recipients
 The selected CSV file will be used to replace the `[DEFAULT_RECIPIENTS]` wildcard when used with email nodes.
 
