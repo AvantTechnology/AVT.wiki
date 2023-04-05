@@ -38,5 +38,16 @@ If there are unsuppressed errors, the total warnings section will appear red and
 
 ![image](https://user-images.githubusercontent.com/43618984/230137991-4411cde1-2ddf-4e31-9339-d90a41af2623.png)
 
+Detailed error information can be viewed for each drive in the [[Drive Detail Window]].
+
+## `F:` Current Flow State
+This section displays the current cycle and step information for the client's flow.
+
+In order for this to be accurate, the flow must actually use the built-in cycle and step counters. See [[Using Cycles & Steps]].
+
+
+
+
+
 
 
