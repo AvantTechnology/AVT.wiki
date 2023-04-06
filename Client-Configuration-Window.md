@@ -13,6 +13,8 @@ See [[Using Cycles & Steps]] for more information about the built-in counters.
 ## Flow Properties
 This section allows the user to add and set flow property reference values for the client.
 
+Flow property references allow each client to use unique values for the globally shared flow. Some examples of this can be: MCU pin number, IDRAC IP, or MQTT outlet name.
+
 Clicking the `Add Property` button will open the [[Property References Dialog]] and the user can pick a property reference from the current flow, or create a new one. 
 
 See [[Client Flow Properties / Property References]] for more information. 
