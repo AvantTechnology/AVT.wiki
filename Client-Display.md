@@ -29,7 +29,7 @@ When running a flow, the title of the currently running nodes will appear here.
 ## `D:` Drives Temperature Range
 This section shows the minimum and maximum temperatures of all the client's test drives. 
 
-## `E:` Drives Total Warnings
+## `E:` Drives Total Errors
 This section shows the total and unsuppressed error counts for all the client's test drives.
 
 Clicking this section will suppress errors.
