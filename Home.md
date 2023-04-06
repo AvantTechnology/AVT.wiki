@@ -22,7 +22,7 @@ Other
 
 
 ## Guides
-[[Installing The Client & Prerequisites]]
+[Installing The Client & Prerequisites](https://github.com/AvantTechnology/AVTServer/wiki/Installing-The-Client-&-Prerequisites)
 
 [[Installing The Server & Prerequisites]]
 
