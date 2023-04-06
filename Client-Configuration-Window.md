@@ -17,4 +17,26 @@ Flow property references allow each client to use unique values for the globally
 
 Clicking the `Add Property` button will open the [[Property References Dialog]] and the user can pick a property reference from the current flow, or create a new one. 
 
+Clicking the red trashcan icon next to an existing flow property will delete it. 
+
 See [[Client Flow Properties / Property References]] for more information. 
+
+## Test Drives
+This section allows the user to select which drives on the client to include in the test. 
+
+Drives can be selected by clicking the checkmark to their right. Drives highlighted in blue are selected.
+
+When the client configuration window opens the client will try to rescan drives. 
+
+| Icon | Description |
+|--|--|
+|![image](https://user-images.githubusercontent.com/43618984/230469463-9b61a32a-2b85-4152-a8ee-18db8e6791fb.png)| Select all drives|
+|![image](https://user-images.githubusercontent.com/43618984/230469249-8ce4a99a-c98c-4085-a40a-0c97d867443c.png)| De-select all drives|
+|![image](https://user-images.githubusercontent.com/43618984/230468571-601a66d3-4227-4b9d-92ae-c7fdd207e08b.png)| Request a rescan from the client|
+
+The user will be warned if the C:\ drive is selected for the test or all test drives do not have the same firmware version.
+
+
+
+
+
