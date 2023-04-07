@@ -24,7 +24,7 @@ Other
 ## Guides
 [Installing The Client & Prerequisites](https://github.com/AvantTechnology/AVTServer/wiki/Installing-The-Client-&-Prerequisites)
 
-[[Installing The Server & Prerequisites]]
+[Installing The Server & Prerequisites](https://github.com/AvantTechnology/AVTServer/wiki/Installing-The-Server-&-Prerequisites)
 
 [[Setting Up The MCU]]
 
