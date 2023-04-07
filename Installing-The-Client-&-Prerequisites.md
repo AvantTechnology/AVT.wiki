@@ -37,14 +37,29 @@ In order for the client to automatically start when the system does, a task sche
 ![image](https://user-images.githubusercontent.com/43618984/230631727-4598f4e8-e631-47a8-9e20-4f64dd407ce0.png)
 
 
-
 ### SmartMonTools
+SmartMonTools is required to get drive information. 
 
-### IOMeter
+Install the [latest SmartMonTools here](https://sourceforge.net/projects/smartmontools/files/)
 
-### JustIO
 
-### VDBench
+### CrystalDiskInfo
+CrystalDiskInfo is required to get drive information. 
+
+Install the [latest CrystalDiskInfo here](https://crystalmark.info/en/download/)
+
+
+### Workloads
+Download this combined workloads zip file: 
+[Workloads.zip](https://github.com/AvantTechnology/AVTServer/files/11179838/Workloads.zip)
+
+And extract the contexts into your `C:\` directory. 
+
+Confirm that these paths exist:
+* `C:\iometer\IOmeter.exe`
+* `C:\JustIO\JustIO.exe`
+* `C:\vdbench50407\vdbench.bat`
+ 
 
 ### Wake On Lan
 
