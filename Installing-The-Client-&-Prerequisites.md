@@ -62,5 +62,14 @@ Confirm that these paths exist:
  
 
 ### Wake On Lan
+In order for Wake On Lan to work the computer must be configured to wake on magic packets.
+
+Sometimes this involves changing settings in the BIOS. Usually this would be under a "power management" section.
+
+Additionally, some settings in Windows need to be changed. [This tutorial](https://www.windowscentral.com/how-enable-and-use-wake-lan-wol-windows-10) does a pretty good job of explaining how to enable those settings.
+
 
 ### Boot To Desktop
+Lastly, to allow the client to run after the system boots up, Window must boot to desktop. 
+
+[This tutorial](https://www.howtogeek.com/754630/how-to-boot-straight-to-the-desktop-on-windows-10/) outlines how to set Windows up to do that.
