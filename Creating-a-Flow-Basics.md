@@ -7,7 +7,7 @@ Each flow is made up of nodes (test actions) and connections between nodes.
 
 A valid flow needs to have exactly one "entry node" which defines where the flow begins. The entry node is generally where a flow containing a loop will loop back to. See [[Flow Best Practices]] for more information.
 
-Similar to the "entry node" a flow can optionally have exactly one "cleanup entry node" which can define a separate section to automatically run after the flow ends for any reason.
+Similar to the "entry node" a flow can optionally have exactly one "cleanup entry node" which defines a separate section to run after the flow ends for any reason.
 
 # Nodes
 A node represents a test action such as shutting down the client system or incrementing a cycle counter.
