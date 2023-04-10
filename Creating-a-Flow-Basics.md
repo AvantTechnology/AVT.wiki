@@ -52,7 +52,7 @@ This button will set the node as the "cleanup entry node" for the flow. Any othe
 
 ![image](https://user-images.githubusercontent.com/43618984/230974710-11f1d9c0-f1f0-4363-b93a-7d81b302519b.png)
 
-The cleanup entry node gets run after the flow is run. This can be used to ensure the client is in a known state such as stopping any workloads or setting an oven to a safe temperature.
+The cleanup entry node gets run after the flow ends for any reason. This can be used to ensure the client is in a known state such as stopping any workloads or setting an oven to a safe temperature.
 
 The cleanup entry node is optional.
 
