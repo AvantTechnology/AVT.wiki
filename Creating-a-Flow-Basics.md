@@ -35,6 +35,32 @@ A node key can be searched with the [Flow Designer Window's Search Button](https
 
 ![image](https://user-images.githubusercontent.com/43618984/230956854-cddafe21-d8f2-4dd7-a79e-acfad661dde5.png)
 
+## Node Buttons
+### Set Entry Node Button
+![image](https://user-images.githubusercontent.com/43618984/230973293-d8f428ee-4634-4867-bc1d-28875aa76769.png)
+
+This button will set the node as the "entry node" for the flow. Any other nodes that were marked as the entry node will be reset. Entry nodes are displayed in green.
+
+![image](https://user-images.githubusercontent.com/43618984/230973567-377ae17a-322d-4d0e-999f-74e0969828e0.png)
+
+The entry node is where the flow begins and one is required for a valid flow.
+
+### Set Cleanup Entry Node Button
+![image](https://user-images.githubusercontent.com/43618984/230974226-ff40adac-d366-42e5-9fff-ae2d8965cf2f.png)
+
+This button will set the node as the "cleanup entry node" for the flow. Any other nodes that were marked as the cleanup entry node will be reset. Cleanup entry nodes are displayed in brown.
+
+![image](https://user-images.githubusercontent.com/43618984/230974710-11f1d9c0-f1f0-4363-b93a-7d81b302519b.png)
+
+The cleanup entry node gets run after the flow is run. This can be used to ensure the client is in a known state such as stopping any workloads or setting an oven to a safe temperature.
+
+The cleanup entry node is optional.
+
+### Delete Node Button
+![image](https://user-images.githubusercontent.com/43618984/230976132-92ea632f-327c-4a69-b9c3-ffbbf1f84b57.png)
+
+This button deletes the node and any connections to or from it. 
+
 
 ## Ports
 A node can have any number of "ports" which get triggered depending on the results of the node's action. These are displayed at the bottom of the node as little tabs. 
@@ -44,5 +70,7 @@ A node can have any number of "ports" which get triggered depending on the resul
 The most common port will be the "Errors" port. This port is included with almost every node, and it will get fired if there is any problem performing the test action. 
 
 Ports are used to create connections to other nodes in order to build out a test flow. 
+
+Double click a port to begin creating a connection. Right click when creating a connection to cancel it.
 
 ![image](https://user-images.githubusercontent.com/43618984/230954193-7efe1b69-cc1f-4a35-93aa-a6db0ee71058.png)
