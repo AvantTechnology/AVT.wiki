@@ -73,4 +73,8 @@ Ports are used to create connections to other nodes in order to build out a test
 
 Double click a port to begin creating a connection. Right click when creating a connection to cancel it.
 
+Double clicking on a port with an existing connection will reset that connection and allow you to create a new one.
+
+Complete a connection by clicking on another node.
+
 ![image](https://user-images.githubusercontent.com/43618984/230954193-7efe1b69-cc1f-4a35-93aa-a6db0ee71058.png)
