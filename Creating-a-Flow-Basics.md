@@ -39,7 +39,7 @@ A node key can be searched with the [Flow Designer Window's Search Button](https
 ### Set Entry Node Button
 ![image](https://user-images.githubusercontent.com/43618984/230973293-d8f428ee-4634-4867-bc1d-28875aa76769.png)
 
-This button will set the node as the "entry node" for the flow. Any other nodes that were marked as the entry node will be reset. Entry nodes are displayed in green.
+This button will set the node as the "entry node" for the flow. Any other nodes that were marked as the entry node will be reset. The entry node is displayed in green.
 
 ![image](https://user-images.githubusercontent.com/43618984/230973567-377ae17a-322d-4d0e-999f-74e0969828e0.png)
 
@@ -48,7 +48,7 @@ The entry node is where the flow begins and one is required for a valid flow.
 ### Set Cleanup Entry Node Button
 ![image](https://user-images.githubusercontent.com/43618984/230974226-ff40adac-d366-42e5-9fff-ae2d8965cf2f.png)
 
-This button will set the node as the "cleanup entry node" for the flow. Any other nodes that were marked as the cleanup entry node will be reset. Cleanup entry nodes are displayed in brown.
+This button will set the node as the "cleanup entry node" for the flow. Any other nodes that were marked as the cleanup entry node will be reset. The cleanup entry node is displayed in brown.
 
 ![image](https://user-images.githubusercontent.com/43618984/230974710-11f1d9c0-f1f0-4363-b93a-7d81b302519b.png)
 
@@ -61,6 +61,12 @@ The cleanup entry node is optional.
 
 This button deletes the node and any connections to or from it. 
 
+## Node Note
+Many nodes will have a note section just above the node properties that can describe the node's behavior and give insight into node properties.
+
+![image](https://user-images.githubusercontent.com/43618984/230987115-916c546b-c7b5-46e9-a8b2-7aca7254d573.png)
+
+If you feel that a certain node requires a note or an improved note, please list its node type in [**this issue**](https://github.com/AvantTechnology/AVTServer/issues/6).
 
 ## Ports
 A node can have any number of "ports" which get triggered depending on the results of the node's action. These are displayed at the bottom of the node as little tabs. 
