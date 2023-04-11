@@ -33,7 +33,7 @@ Other
 [[Compiling Session Data]]
 
 [[Creating a Flow Basics]]
- - [[Client Flow Properties / Property References]]
+ - [Client Flow Properties & Property References](https://github.com/AvantTechnology/AVTServer/wiki/Client-Flow-Properties--&-Property-References)
  - [[Flow Best Practices]]
  - [[Using Cycles & Steps]]
  - [[Creating Synchronized Flows]]
