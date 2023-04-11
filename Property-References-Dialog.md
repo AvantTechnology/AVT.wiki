@@ -5,4 +5,4 @@ This dialog allows the user to create and pick property references.
 
 When this dialog is opened from a node's property, existing property references will be filtered by the node's property type.
 
-See [[[Client Flow Properties / Property References]] for more information.
+See [[Client Flow Properties / Property References]] for more information.
