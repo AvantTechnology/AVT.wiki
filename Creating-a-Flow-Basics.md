@@ -5,9 +5,20 @@ Flows can be loaded, saved, and created in the [[Flow Designer Window]].
 
 Each flow is made up of nodes (test actions) and connections between nodes.
 
+### Entry Node
 A valid flow needs to have exactly one "entry node" which defines where the flow begins. The entry node is generally where a flow containing a loop will loop back to. See [[Flow Best Practices]] for more information.
 
-Similar to the "entry node" a flow can optionally have exactly one "cleanup entry node" which defines a separate section to run after the flow ends for any reason.
+### Cleanup Entry Node
+Similar to the "entry node" a flow can optionally have exactly one "cleanup entry node" which defines a separate section to run after the flow ends for any reason. This separate section can be used to "cleanup" the flow by stopping any running workloads, setting the oven back to a safe temperature, or anything else that the nodes will allow.
+
+### Flow Ending Conditions
+Once a flow is started there are only two scenarios which will cause it to end:
+
+* **A disconnected port is triggered:** This can be intentional if you design the flow to stop after a specific condition by leaving the node's ports disconnected. Or it can be accidental, when a the flow goes along an unanticipated path and triggers a disconnected port (most of the time this is the "Errors" port).
+* **The flow is manually halted:** If the user clicks the stop button the flow will be immediately terminated.
+
+After either scenario, if a "cleanup entry node" is configured, it will be run.
+
 
 # Nodes
 A node represents a test action such as shutting down the client system or incrementing a cycle counter.
@@ -73,7 +84,7 @@ A node can have any number of "ports" which get triggered depending on the resul
 
 ![image](https://user-images.githubusercontent.com/43618984/230954659-9416ce1f-bb48-4e5d-8c62-b497ca5e4fb7.png)
 
-The most common port will be the "Errors" port. This port is included with almost every node, and it will get fired if there is any problem performing the test action. 
+The most common port will be the "Errors" port. This port is included with almost every node, and it will get triggers if there is any problem performing the test action. 
 
 Ports are used to create connections to other nodes in order to build out a test flow. 
 
