@@ -17,8 +17,12 @@ Once a flow is started there are only two scenarios which will cause it to end:
 * **A disconnected port is triggered:** This can be intentional if you design the flow to stop after a specific condition by leaving the node's ports disconnected. Or it can be accidental, when a the flow goes along an unanticipated path and triggers a disconnected port (most of the time this is the "Errors" port).
 * **The flow is manually halted:** If the user clicks the stop button the flow will be immediately terminated.
 
-After either scenario, if a "cleanup entry node" is configured, it will be run.
+After either scenario, if a "cleanup entry node" exists, it will be run.
 
+### Flow Validation
+A flow needs to be validated before it can be run. Validation ensures that nodes are connected correctly and node properties are within sane tolerances.
+
+Validation happens automatically when a flow is set, but it can be manually done in the flow designer using the [Validate Button](https://github.com/AvantTechnology/AVTServer/wiki/Flow-Designer-Window#g-validate-flow). 
 
 # Nodes
 A node represents a test action such as shutting down the client system or incrementing a cycle counter.
@@ -90,6 +94,10 @@ There are currently 5 types of properties:
 |`Double`| Can be any number including fractional numbers| ![image](https://user-images.githubusercontent.com/43618984/231218412-6f4079a4-e951-4320-865d-0b8bdaf7d52d.png)|
 |`Boolean`| Can be `Enabled` or `Disabled`| ![image](https://user-images.githubusercontent.com/43618984/231217557-3009ea5a-5e62-4538-9033-f3cad986ab81.png)|
 |`Item Switch`| Similar to `String` but limited to a specific set of values| ![image](https://user-images.githubusercontent.com/43618984/231219126-c3a2b38e-f04d-4e44-ba7a-344373dd1df6.png)|
+
+Because the flow is shared among all clients in the session, flow properties will be the same for all clients. There may be cases where you would want to use different flow property values per client, such as MCU pin number, or SNMP outlet number. This can be done using "property references".
+
+### Property References
 
 
 ## Node Ports
