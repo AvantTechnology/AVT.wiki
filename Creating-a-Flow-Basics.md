@@ -98,16 +98,32 @@ There are currently 5 types of properties:
 Because the flow is shared among all clients in the session, flow properties will be the same for all clients. There may be cases where you would want to use different flow property values per client, such as MCU pin number, or SNMP outlet number. This can be done using "property references".
 
 ### Property References
+Property references allow each client to have a unique value for node properties.
 
+When designing a flow, link a property reference by clicking the "link" icon:
+
+![image](https://user-images.githubusercontent.com/43618984/231226100-c7b6ce58-32c7-4050-9b5b-1a8ba33f8781.png)
+
+Clicking the link icon will open the [[Property References Dialog]]. The property references dialog will all you to pick or create a property reference that matches the original property's type.
+
+After linking a property reference, its key will appear next to the property name preceded by an @ symbol:
+
+![image](https://user-images.githubusercontent.com/43618984/231227224-b8333c72-b725-4547-9948-3c60257d1ecb.png)
+
+Clear an existing property reference by clicking the red icon to the right of it:
+
+![image](https://user-images.githubusercontent.com/43618984/231227663-2b2f8917-9693-42a7-bf53-b1e8980b9445.png)
+
+When a property reference is used in a flow, each client in the session must define a value for it. 
 
 ## Node Ports
 A node can have any number of "ports" which get triggered depending on the results of the node's action. These are displayed at the bottom of the node as little tabs. 
 
 ![image](https://user-images.githubusercontent.com/43618984/230954659-9416ce1f-bb48-4e5d-8c62-b497ca5e4fb7.png)
 
-The most common port will be the "Errors" port. This port is included with almost every node, and it will get triggers if there is any problem performing the test action. 
-
 Ports are used to create connections to other nodes in order to build out a test flow. 
+
+The most common port will be the "Errors" port. This port is included with almost every node, and it will get triggers if there is any problem performing the test action. 
 
 Double click a port to begin creating a connection. Right click when creating a connection to cancel it.
 
