@@ -79,7 +79,20 @@ Many nodes will have a note section just above the node properties that can desc
 
 If you feel that a certain node requires a note or an improved note, please list its node type in [**this issue**](https://github.com/AvantTechnology/AVTServer/issues/6).
 
-## Ports
+## Node Properties
+Nodes can have any number of properties. Each property has a name and type.
+
+There are currently 5 types of properties:
+| Type | Description | Example |
+|--|--|--|
+|`String`| Can be any sequence of numbers or characters| ![image](https://user-images.githubusercontent.com/43618984/231218046-8f880bb3-9854-46e7-b37d-2de4195a057b.png)|
+|`Integer`| Can be any whole number|![image](https://user-images.githubusercontent.com/43618984/231217049-bfe2ff60-1983-4ced-8e53-4fb9eb2d3a83.png)|
+|`Double`| Can be any number including fractional numbers| ![image](https://user-images.githubusercontent.com/43618984/231218412-6f4079a4-e951-4320-865d-0b8bdaf7d52d.png)|
+|`Boolean`| Can be `Enabled` or `Disabled`| ![image](https://user-images.githubusercontent.com/43618984/231217557-3009ea5a-5e62-4538-9033-f3cad986ab81.png)|
+|`Item Switch`| Similar to `String` but limited to a specific set of values| ![image](https://user-images.githubusercontent.com/43618984/231219126-c3a2b38e-f04d-4e44-ba7a-344373dd1df6.png)|
+
+
+## Node Ports
 A node can have any number of "ports" which get triggered depending on the results of the node's action. These are displayed at the bottom of the node as little tabs. 
 
 ![image](https://user-images.githubusercontent.com/43618984/230954659-9416ce1f-bb48-4e5d-8c62-b497ca5e4fb7.png)
