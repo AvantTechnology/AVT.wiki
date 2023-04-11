@@ -1,4 +1,4 @@
-# Client Flow Properties / Property References
+# Client Flow Properties & Property References
 Because the flow is shared among all clients in the session, node properties will be the same for all clients. There may be cases where you would want to use different node property values per client, such as MCU pin number, or SNMP outlet number. This can be done using "property references".
 
 Property references allow each client to have a unique value for node properties.
