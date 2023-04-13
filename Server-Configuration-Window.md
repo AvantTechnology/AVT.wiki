@@ -30,4 +30,4 @@ It is recommended that this flow be very concise and not contain any loops. See 
 ## Email Recipients
 The selected CSV file will be used to replace the `[DEFAULT_RECIPIENTS]` wildcard when used with email nodes.
 
-In order for emails to work correctly, the server's IP needs to be whitelisted. See [[Installing The Server & Prerequisites]].
+In order for emails to work correctly, the server's IP needs to be whitelisted. See [Installing The Server & Prerequisites](https://github.com/AvantTechnology/AVT/wiki/Installing-The-Server-&-Prerequisites).
