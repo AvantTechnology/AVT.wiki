@@ -22,7 +22,7 @@ After either scenario, if a "cleanup entry node" exists, it will be run.
 ### Flow Validation
 A flow needs to be validated before it can be run. Validation ensures that nodes are connected correctly and node properties are within sane tolerances.
 
-Validation happens automatically when a flow is set, but it can be manually done in the flow designer using the [Validate Button](https://github.com/AvantTechnology/AVTServer/wiki/Flow-Designer-Window#g-validate-flow). 
+Validation happens automatically when a flow is set, but it can be manually done in the flow designer using the [Validate Button](https://github.com/AvantTechnology/AVT/wiki/Flow-Designer-Window#g-validate-flow). 
 
 # Nodes
 A node represents a test action such as shutting down the client system or incrementing a cycle counter.
@@ -46,7 +46,7 @@ Every node gets a unique key that identifies it in the flow. This key is referen
 
 Double clicking a node will copy its key to the clipboard. 
 
-A node key can be searched with the [Flow Designer Window's Search Button](https://github.com/AvantTechnology/AVTServer/wiki/Flow-Designer-Window#i-search-node).
+A node key can be searched with the [Flow Designer Window's Search Button](https://github.com/AvantTechnology/AVT/wiki/Flow-Designer-Window#i-search-node).
 
 ![image](https://user-images.githubusercontent.com/43618984/230956854-cddafe21-d8f2-4dd7-a79e-acfad661dde5.png)
 
@@ -98,7 +98,7 @@ There are currently 5 types of properties:
 Because the flow is shared among all clients in the session, flow properties will be the same for all clients. There may be cases where you would want to use different flow property values per client, such as MCU pin number, or SNMP outlet number. This can be done using "property references".
 
 ### Property References
-Property references allow each client to have a unique value for node properties. This is an advanced feature, read more about it in the [Client Flow Properties & Property References](https://github.com/AvantTechnology/AVTServer/wiki/Client-Flow-Properties--&-Property-References) section.
+Property references allow each client to have a unique value for node properties. This is an advanced feature, read more about it in the [Client Flow Properties & Property References](https://github.com/AvantTechnology/AVT/wiki/Client-Flow-Properties--&-Property-References) section.
 
 ## Node Ports
 A node can have any number of "ports" which get triggered depending on the results of the node's action. These are displayed at the bottom of the node as little tabs. 
