@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/43618984/228629916-32872d8f-c72a-4ea2-a3b6-39a041433ce7.png)
+![image](https://user-images.githubusercontent.com/43618984/231838359-af39bcf8-5926-47f2-801f-1a56fe850c29.png)
 
 ## Client Tools Window
 This window is for convivence and can perform several basic actions on the selected client systems.
@@ -24,6 +24,13 @@ Link a property reference by clicking the link icon:
 
 ### RACADM
 Can send RACADM power up, shutdown, and force shutdown commands to a specific IDRAC IP or an IP defined by each selected client's Flow Property Variables. See [[Client Flow Properties / Property References]].
+
+Link a property reference by clicking the link icon: 
+
+![image](https://user-images.githubusercontent.com/43618984/228633264-12936157-3fbd-442a-a3d1-821bd401f007.png)
+
+### ASRock BMC
+Can send ASRock BMC power on, power off, shutdown, power cycle, and power reset commands to a specific BMC IP or an IP defined by each selected client's Flow Property Variables. See [[Client Flow Properties / Property References]].
 
 Link a property reference by clicking the link icon: 
 
