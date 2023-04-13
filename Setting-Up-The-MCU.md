@@ -32,7 +32,7 @@ There is a trade-off though, as the Arduino only supports 5 volt logic and the T
 ## Using the MCU
 1. Connect the programmed MCU into the server computer. 
 2. Open up the [[MCU Configuration Window]] and enter the MCU's COM port and use `9600` as the baud rate.
-3. Click "Save" and wait for the MCU to connect (indicated by the MCU icon turning blue). See [Main Window: Open MQTT Configuration Window](https://github.com/AvantTechnology/AVTServer/wiki/Main-Window#l-open-mcu-configuration-window) for more information.
+3. Click "Save" and wait for the MCU to connect (indicated by the MCU icon turning blue). See [Main Window: Open MQTT Configuration Window](https://github.com/AvantTechnology/AVT/wiki/Main-Window#l-open-mcu-configuration-window) for more information.
 
 
 
