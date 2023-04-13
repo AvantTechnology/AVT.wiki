@@ -1,4 +1,4 @@
-Welcome to the AVTServer wiki!
+Welcome to the AVT Suite wiki!
 
 ## Specific Docs:
 [[Main Window]]
