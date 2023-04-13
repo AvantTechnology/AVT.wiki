@@ -22,9 +22,9 @@ Other
 
 
 ## Guides
-[Installing The Client & Prerequisites](https://github.com/AvantTechnology/AVTServer/wiki/Installing-The-Client-&-Prerequisites)
+[Installing The Client & Prerequisites](https://github.com/AvantTechnology/AVT/wiki/Installing-The-Client-&-Prerequisites)
 
-[Installing The Server & Prerequisites](https://github.com/AvantTechnology/AVTServer/wiki/Installing-The-Server-&-Prerequisites)
+[Installing The Server & Prerequisites](https://github.com/AvantTechnology/AVT/wiki/Installing-The-Server-&-Prerequisites)
 
 [[Setting Up The MCU]]
 
@@ -33,7 +33,7 @@ Other
 [[Compiling Session Data]]
 
 [[Creating a Flow Basics]]
- - [Client Flow Properties & Property References](https://github.com/AvantTechnology/AVTServer/wiki/Client-Flow-Properties--&-Property-References)
+ - [Client Flow Properties & Property References](https://github.com/AvantTechnology/AVT/wiki/Client-Flow-Properties--&-Property-References)
  - [[Flow Best Practices]]
  - [[Using Cycles & Steps]]
  - [[Creating Synchronized Flows]]
