@@ -19,7 +19,7 @@ Clicking the `Add Property` button will open the [[Property References Dialog]] 
 
 Clicking the red trashcan icon next to an existing flow property will delete it. 
 
-See [[Client Flow Properties / Property References]] for more information. 
+See [Client Flow Properties & Property References](https://github.com/AvantTechnology/AVT/wiki/Client-Flow-Properties--&-Property-References) for more information. 
 
 ## Test Drives
 This section allows the user to select which drives on the client to include in the test. 
