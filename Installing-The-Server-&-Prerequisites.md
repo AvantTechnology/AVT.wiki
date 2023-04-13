@@ -12,7 +12,7 @@ If the application does not start, install the [.NET Framework 4.8 Runtime](http
 
 
 ### ASRock Management Tool
-To control an ASRock BMC, the management tool needs to be installed on the server.
+To control an ASRock BMC, the management tool needs to be installed on the server computer.
 
 1. Download and launch the [ASRock Rack Server Management Utility](https://www.asrockrack.com/support/SMU.asp)
 2. When prompted to select the destination location, enter `C:\asrrmgmttool`
@@ -22,3 +22,7 @@ To control an ASRock BMC, the management tool needs to be installed on the serve
 3. Complete the install
  
 ### RACADM
+To control a RACADM iDRAC device, the racadm tool needs to be installed on the server computer.
+
+1. Download and extract the contents of [rac5.zip](https://github.com/AvantTechnology/AVT/files/11224982/rac5.zip) file to the `C:\` directory.
+2. Ensure that the path `C:\rac5\racadm.exe` exists.
