@@ -61,6 +61,17 @@ Confirm that these paths exist:
 * `C:\vdbench50407\vdbench.bat`
  
 
+### Windows Device Console (devcon.exe)
+The windows device console can be used to rescan or remove devices.
+
+Download the utils zip file:
+[utils.zip](https://github.com/AvantTechnology/AVT/files/11254109/utils.zip)
+
+Extract the contents into your `C:\` directory.
+
+Ensure the path `C:\utils\devcon.exe` exists.
+
+
 ### Wake On Lan
 In order for Wake On Lan to work the computer must be configured to wake on magic packets.
 
