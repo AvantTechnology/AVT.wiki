@@ -51,7 +51,7 @@ Install the [latest CrystalDiskInfo here](https://crystalmark.info/en/download/)
 
 ### Workloads
 Download this combined workloads zip file: 
-[Workloads.zip](https://github.com/AvantTechnology/AVTServer/files/11179838/Workloads.zip)
+[Workloads.zip](https://github.com/AvantTechnology/AVT/files/11263480/Workloads.zip)
 
 And extract the contexts into your `C:\` directory. 
 
