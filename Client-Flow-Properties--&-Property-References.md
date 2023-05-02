@@ -19,4 +19,4 @@ Clear an existing property reference by clicking the red icon to the right of it
 
 When a property reference is used in a flow, each client in the session must define a value for it. 
 
-Property reference values can bet set for each client in the [Client Configuration Window - Flow Properties section](https://github.com/AvantTechnology/AVTServer/wiki/Client-Configuration-Window#flow-properties).
+Property reference values can bet set for each client in the [Client Configuration Window - Flow Properties section](https://github.com/AvantTechnology/AVT/wiki/Client-Configuration-Window#flow-properties).
