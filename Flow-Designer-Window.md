@@ -49,7 +49,7 @@ Clicking the "Clear" button will clear and hide the messages section.
 ## `H:` Help
 Opens a help text dialog.
 
-![image](https://user-images.githubusercontent.com/43618984/230115533-9ab388af-8efc-482d-979d-b7ddd74654dc.png)
+![image](https://user-images.githubusercontent.com/43618984/235787550-c861cabd-d7e1-4b01-8a5c-127eae597a74.png)
 
 
 ## `I:` Search Node
@@ -76,6 +76,10 @@ This is where nodes can be configured, arranged, and connected.
 Left clicking and dragging on a node will mode it.
 
 Left clicking and dragging on the canvas will move the view. 
+
+Hold CTRL and click multiple nodes to select them and move them as a group.
+
+While nodes are selected, CTRL+D will duplicate any selected nodes. 
 
 Scrolling with the scroll wheel or clicking the zoom control buttons in the top right, will zoom in and out of the flow.
 
