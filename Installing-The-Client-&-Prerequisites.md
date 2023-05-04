@@ -71,6 +71,13 @@ Extract the contents into your `C:\` directory.
 
 Ensure the path `C:\utils\devcon.exe` exists.
 
+### Micron Vendor Commands
+In order to use the Micron Vendor Commands nodes, the MicronVendorCommands application must exist on the client computer.
+
+Download the [latest version of the MicronVendorCommands application here](https://github.com/AvantTechnology/MicronVendorCommands/releases)
+
+Copy it to the client system so that it exists at the path: `C:\NVMeVU\MicronVendorCommands.exe`
+
 
 ### Wake On Lan
 In order for Wake On Lan to work the computer must be configured to wake on magic packets.
