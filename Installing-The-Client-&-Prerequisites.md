@@ -78,6 +78,8 @@ Download the [latest version of the MicronVendorCommands application here](https
 
 Copy it to the client system so that it exists at the path: `C:\NVMeVU\MicronVendorCommands.exe`
 
+Also don't forget to copy the DLLs! 
+
 
 ### Wake On Lan
 In order for Wake On Lan to work the computer must be configured to wake on magic packets.
