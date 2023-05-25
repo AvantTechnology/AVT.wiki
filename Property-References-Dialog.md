@@ -5,7 +5,7 @@ This dialog allows the user to create and pick property references.
 
 When this dialog is opened from a node's property, existing property references will be filtered by the node's property type.
 
-See [Client Flow Properties / Property References](https://github.com/AvantTechnology/AVT/wiki/Client-Flow-Properties--&-Property-References) for more information.
+#### See [Client Flow Properties / Property References](https://github.com/AvantTechnology/AVT/wiki/Client-Flow-Properties--&-Property-References) for more information.
 
 ### Select Property Reference
 Click the "Use" button next to the desired property reference to select it and close the dialog.
