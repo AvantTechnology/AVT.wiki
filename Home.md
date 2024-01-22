@@ -26,6 +26,8 @@ Other
 
 [Installing The Server & Prerequisites](https://github.com/AvantTechnology/AVT/wiki/Installing-The-Server-&-Prerequisites)
 
+[[Mass Updating Client Software Remotely]]
+
 [[Setting Up The MCU]]
 
 [Setting Up Tasmota Plugs (MQTT)](https://github.com/AvantTechnology/AVTSuiteCore/wiki/Setting-Up-Tasmota-Plugs)
