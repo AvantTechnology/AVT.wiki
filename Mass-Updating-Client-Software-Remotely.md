@@ -2,7 +2,7 @@
 
 ### 2. Ensure that the client systems that you want to update are powered on and are running a version of the AVT Client software.
 
-### 3. On the server system, make sure the AVT Server software is running and open the Client File Operations Window:
+### 3. On the server system, make sure the AVT Server software is running and open the [[Client File Operations Window]]:
 
 ![image](https://github.com/AvantTechnology/AVT/assets/43618984/e2d5bd52-d190-43b1-a067-b8a610bc2817)
 
