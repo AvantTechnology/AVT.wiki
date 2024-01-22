@@ -1,5 +1,3 @@
-# Mass Updating Client Software Remotely
-
 ### 1. Download the [latest client](https://github.com/AvantTechnology/AVTClient/releases) and copy that to the **SERVER** system.
 
 ### 2. Ensure that the client systems that you want to update are powered on and are running a version of the AVT Client software.
