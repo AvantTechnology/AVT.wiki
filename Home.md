@@ -32,6 +32,8 @@ Other
 
 [Setting Up Tasmota Plugs (MQTT)](https://github.com/AvantTechnology/AVTSuiteCore/wiki/Setting-Up-Tasmota-Plugs)
 
+[[WOL Hardware Setup]]
+
 [[Compiling Session Data]]
 
 [[Creating a Flow Basics]]
