@@ -88,6 +88,8 @@ Sometimes this involves changing settings in the BIOS. Usually this would be und
 
 Additionally, some settings in Windows need to be changed. [This tutorial](https://www.windowscentral.com/how-enable-and-use-wake-lan-wol-windows-10) does a pretty good job of explaining how to enable those settings.
 
+Some systems can be trickier than others. Check wiki page [[WOL Hardware Setup]] if there is a guide for a tricky system. If you have a tricky system and figure it out, please update that page with the system name and your notes!
+
 
 ### Boot To Desktop
 Lastly, to allow the client to run after the system boots up, Window must boot to desktop. 
