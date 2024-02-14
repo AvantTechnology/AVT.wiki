@@ -1,7 +1,7 @@
 Some systems are a little bit more difficult to get WOL working properly. This page will serve as a catalog of those systems and guide to get them working.
 
 
-### Asrock X570 Steel Legend
+## Asrock X570 Steel Legend
 
 _Notes from Travis:_
 - Made sure the Ethernet Power Management properties options were selected 
