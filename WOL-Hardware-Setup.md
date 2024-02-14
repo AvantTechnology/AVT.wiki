@@ -10,3 +10,4 @@ _Notes from Travis:_
 
 _Notes from Brian:_
 - After changing driver settings, try shutting down the system completely and also turning off the power supply.
+- The GPU was also moved to a different slot during testing, but it likely did not have an effect. 
