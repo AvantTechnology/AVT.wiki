@@ -61,6 +61,7 @@ Confirm that these paths exist:
 * `C:\vdbench50407\vdbench.bat`
 * `C:\diskspd\diskspd.exe`
  
+_TODO BurnInTest installation instructions with blank.bitcfg. Need to talk to Scott about this._
 
 ### Windows Device Console (devcon.exe)
 The windows device console can be used to rescan or remove devices.
