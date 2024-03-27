@@ -50,8 +50,8 @@ Install the [latest CrystalDiskInfo here](https://crystalmark.info/en/download/)
 
 
 ### Workloads
-Download this combined workloads zip file: 
-[Workloads.zip](https://github.com/AvantTechnology/AVT/files/11263480/Workloads.zip)
+Download this combined workloads zip file: [Workloads.zip](https://github.com/AvantTechnology/AVT/files/14780951/Workloads.zip)
+
 
 And extract the contexts into your `C:\` directory. 
 
@@ -59,6 +59,7 @@ Confirm that these paths exist:
 * `C:\iometer\IOmeter.exe`
 * `C:\JustIO\JustIO.exe`
 * `C:\vdbench50407\vdbench.bat`
+* `C:\diskspd\diskspd.exe`
  
 
 ### Windows Device Console (devcon.exe)
