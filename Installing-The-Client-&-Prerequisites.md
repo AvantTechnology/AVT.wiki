@@ -53,7 +53,7 @@ Install the [latest CrystalDiskInfo here](https://crystalmark.info/en/download/)
 Download this combined workloads zip file: [Workloads.zip](https://github.com/AvantTechnology/AVT/files/14780951/Workloads.zip)
 
 
-And extract the contexts into your `C:\` directory. 
+And extract the contents into your `C:\` directory. 
 
 Confirm that these paths exist:
 * `C:\iometer\IOmeter.exe`
