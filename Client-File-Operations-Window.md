@@ -14,4 +14,6 @@ This mode can transfer a file from the server system to the client systems with 
 
 This mode will update the client software and optionally restart the client.
 
+See [[Mass Updating Client Software Remotely]] for more detailed instructions on how to use the update client feature.
+
 The update is complete when the client is restarted. However if you want to update many clients without interrupting running sessions you can disable restarting of the client. This means that the next time the client restarts as a component of its flow, it will be the running the updated version.
