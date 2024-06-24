@@ -66,6 +66,7 @@ Confirm that these paths exist:
 * `C:\diskspd\diskspd.exe`
  
 _TODO BurnInTest installation instructions with blank.bitcfg. Need to talk to Scott about this._
+[blank.zip](https://github.com/user-attachments/files/15959345/blank.zip)
 
 ### Windows Device Console (devcon.exe)
 The windows device console can be used to rescan or remove devices.
