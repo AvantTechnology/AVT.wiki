@@ -48,6 +48,12 @@ CrystalDiskInfo is required to get drive information.
 
 Install the [latest CrystalDiskInfo here](https://crystalmark.info/en/download/)
 
+Make sure you download the installer and not the portable version:
+
+![image](https://github.com/user-attachments/assets/bacd1657-697f-4dad-a898-1dc047365e06)
+
+The executable should exist in `C:\Program Files\CrystalDiskInfo\DiskInfo64.exe`
+
 We have seen issues on some systems where the CrystalDiskInfo settings will change seemingly randomly, resulting in drives no longer showing up in CDI.
 
 Our best fix is to replace `C:\Program Files\CrystalDiskInfo\DiskInfo.ini` with the one in [DiskInfo.zip](https://github.com/AvantTechnology/AVT/files/14857998/DiskInfo.zip) and make the file READ ONLY.
