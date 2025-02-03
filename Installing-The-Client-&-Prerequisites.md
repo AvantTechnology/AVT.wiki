@@ -71,8 +71,10 @@ Confirm that these paths exist:
 * `C:\vdbench50407\vdbench.bat`
 * `C:\diskspd\diskspd.exe`
  
-_TODO BurnInTest installation instructions with blank.bitcfg. Need to talk to Scott about this._
-[blank.zip](https://github.com/user-attachments/files/15959345/blank.zip)
+If you plan on using BurnInTest nodes:
+* Install BurnInTest 8.1 to the default location
+* Copy blank.bitcfg from [blank.zip](https://github.com/user-attachments/files/15959345/blank.zip) to `C:\Program Files\BurnInTest\blank.bitcfg`
+
 
 ### Windows Device Console (devcon.exe)
 The windows device console can be used to rescan or remove devices.
