@@ -1,6 +1,9 @@
 ## Installation
 Create a folder at the path `C:\AVTClient` and place the [latest client](https://github.com/AvantTechnology/AVTClient/releases) in that folder.
 
+> [!WARNING] 
+> Experimental client installer only for reliability server: [AVTClientInstaller.zip](https://github.com/user-attachments/files/19371179/AVTClientInstaller.zip)
+
 ## Prerequisites
 
 ### .NET 4.8
