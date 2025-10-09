@@ -30,7 +30,7 @@ Other
 
 [[Setting Up The MCU]]
 
-[Setting Up Tasmota Plugs (MQTT)](https://github.com/AvantTechnology/AVTSuiteCore/wiki/Setting-Up-Tasmota-Plugs)
+[Setting Up Tasmota Plugs (MQTT)](https://github.com/AvantTechnology/AVT/wiki/Setting-Up-Tasmota-Plugs)
 
 [[WOL Hardware Setup]]
 
